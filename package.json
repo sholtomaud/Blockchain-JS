@@ -11,7 +11,7 @@
   "author": "patrick.triest@gmail.com",
   "license": "MIT",
   "dependencies": {
-    "immutable": "3.8.2",
+    "immutable": "4.3.8",
     "sjcl": "1.0.7"
   }
 }
